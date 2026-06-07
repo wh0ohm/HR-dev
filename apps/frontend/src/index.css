@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+:root {
+  --font-sans: 'IBM Plex Sans', ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+
+  --bg-0: #ffffff;
+  --bg-1: #f7f8fa;
+  --bg-2: #eef0f4;
+  --bd:   #e5e7eb;
+  --bd-2: #d4d7dd;
+
+  --fg-0: #0f172a;
+  --fg-1: #334155;
+  --fg-2: #64748b;
+  --fg-3: #94a3b8;
+
+  --ac:  #2563eb;
+  --ok:  #16a34a;
+  --wn:  #d97706;
+  --er:  #dc2626;
+
+  --gap:      16px;
+  --pad-stat: 14px 16px;
+  --pad-nav:  7px 10px;
+  --pad-top:  16px 24px;
+  --add-h:    40px;
+}
+
+.dark {
+  --bg-0: #0f172a;
+  --bg-1: #0a1322;
+  --bg-2: #1e293b;
+  --bd:   #1e293b;
+  --bd-2: #334155;
+  --fg-0: #f8fafc;
+  --fg-1: #cbd5e1;
+  --fg-2: #94a3b8;
+  --fg-3: #64748b;
+}
+
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; margin: 0; }
+
+body {
+  font-family: var(--font-sans);
+  background: var(--bg-1);
+  color: var(--fg-0);
+  font-size: 13px;
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  grid-template-rows: auto 1fr;
+  grid-template-areas:
+    "side top"
+    "side main";
+  height: 100vh;
+}

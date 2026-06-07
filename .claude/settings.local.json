@@ -1,0 +1,38 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(docker exec *)",
+      "Bash(bun run *)",
+      "Bash(bun add *)",
+      "Bash(psql *)",
+      "Bash(curl -sf http://localhost:3000/health)",
+      "Bash(echo \"exit: $?\")",
+      "Bash(echo \"EXIT: $?\")",
+      "Bash(curl -s -c /tmp/mcookies.txt -X POST http://localhost:3000/auth/dev-login -H 'Content-Type: application/json' -d '{\"email\":\"manager@company.co.th\"}')",
+      "Bash(python3 -c \"import json,sys; d=json.load\\(sys.stdin\\); print\\('Manager:', d['name'], 'role:', d['roleName']\\)\")",
+      "Bash(curl -s -c /tmp/mcookies.txt -b /tmp/mcookies.txt http://localhost:3000/kpi/submissions/team)",
+      "Bash(python3 -c ' *)",
+      "Bash(curl -s -c /tmp/hrcookies2.txt -X POST http://localhost:3000/auth/dev-login -H 'Content-Type: application/json' -d '{\"email\":\"hr@company.co.th\"}')",
+      "Bash(python3 -c \"import json,sys; d=json.load\\(sys.stdin\\); print\\('HR:', d['name']\\)\")",
+      "Bash(curl -s -c /tmp/hrcookies2.txt -b /tmp/hrcookies2.txt http://localhost:3000/hr/grading)",
+      "Bash(curl -s -c /tmp/mgrcookies.txt -X POST http://localhost:3000/auth/dev-login -H 'Content-Type: application/json' -d '{\"email\":\"manager@company.co.th\"}')",
+      "Bash(python3 -c \"import json,sys; d=json.load\\(sys.stdin\\); print\\('Manager:', d['name']\\)\")",
+      "Bash(curl -s -b /tmp/mgrcookies.txt http://localhost:3000/kpi/submissions/team)",
+      "Bash(curl -s -b /tmp/hrcookies2.txt http://localhost:3000/hr/grading)",
+      "Bash(curl -s -c /tmp/danacookies.txt -X POST http://localhost:3000/auth/dev-login -H 'Content-Type: application/json' -d '{\"email\":\"lead@company.co.th\"}')",
+      "Bash(python3 -c \"import json,sys; d=json.load\\(sys.stdin\\); print\\('User:', d['name'], '| Role:', d['roleName']\\)\")",
+      "Bash(curl -s -b /tmp/danacookies.txt http://localhost:3000/kpi/submissions)",
+      "Bash(curl -s -b /tmp/danacookies.txt -X POST http://localhost:3000/kpi/submissions -H 'Content-Type: application/json' -d '{ *)",
+      "Bash(python3 -c \"import json,sys; d=json.load\\(sys.stdin\\); print\\('Result:', d.get\\('error'\\) or 'OK - submission ID: ' + str\\(d.get\\('submissionId'\\) or d.get\\('id', 'unknown'\\)\\)\\)\")",
+      "Bash(python3 -c \"import json,sys; d=json.load\\(sys.stdin\\); print\\(json.dumps\\(d, indent=2\\)\\)\")",
+      "Bash(curl -s -b /tmp/hrcookies2.txt http://localhost:3000/kpi/submissions/team)",
+      "Bash(curl -s -c /tmp/hrcookies3.txt -X POST http://localhost:3000/auth/dev-login -H 'Content-Type: application/json' -d '{\"email\":\"hr@company.co.th\"}')",
+      "Bash(curl -s -b /tmp/hrcookies3.txt \"http://localhost:3000/kpi/submissions/team\")",
+      "Bash(pkill -f \"bun.*src/index.ts\")",
+      "Bash(echo \"Backend PID: $!\")",
+      "Bash(curl -sf --max-time 3 http://localhost:3000/health)",
+      "Bash(ls /Users/wararatboonchieng/.claude/plans/ 2>/dev/null || echo \"directory does not exist\")",
+      "Bash(git -C /Users/wararatboonchieng/HR-web/hr-app status)"
+    ]
+  }
+}
